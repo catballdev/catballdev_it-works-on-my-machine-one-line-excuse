@@ -1,0 +1,1 @@
+In my defense, checkout loaded in 12ms at 9:04 AM while the CEO screen-shared a 502 to the board — I forgot my /etc/hosts has pointed prod to 127.0.0.1 since I faked our Series A demo.
